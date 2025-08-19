@@ -1,0 +1,120 @@
+.ranking-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.ranking-list h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.sort-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.sort-button {
+  padding: 0.8rem 1.5rem;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.sort-button:hover {
+  background-color: #e9ecef;
+}
+
+.sort-button.active {
+  background-color: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  color: #666;
+}
+
+.ranking-table-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.ranking-table th,
+.ranking-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.ranking-table th {
+  background-color: #f8f9fa;
+  color: #2c3e50;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ranking-table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.ranking-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Top 3 students styling */
+.ranking-table tbody tr.top-1 {
+  background-color: #fff3cd;
+}
+
+.ranking-table tbody tr.top-2 {
+  background-color: #e2e3e5;
+}
+
+.ranking-table tbody tr.top-3 {
+  background-color: #f8d7da;
+}
+
+.ranking-table tbody tr.top-1:hover,
+.ranking-table tbody tr.top-2:hover,
+.ranking-table tbody tr.top-3:hover {
+  filter: brightness(0.95);
+}
+
+@media (max-width: 768px) {
+  .ranking-list {
+    padding: 1rem;
+  }
+
+  .sort-controls {
+    flex-direction: column;
+  }
+
+  .sort-button {
+    width: 100%;
+  }
+
+  .ranking-table th,
+  .ranking-table td {
+    padding: 0.8rem;
+  }
+} 
